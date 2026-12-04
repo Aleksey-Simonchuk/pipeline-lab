@@ -1,0 +1,12 @@
+# CVE-2026-107494: OpenSSL DoS via QUIC frame queueing
+# Статус: fixed в 3.5.10-1~deb13u1, но базовый python:3.12-slim ещё содержит 3.5.9
+# Подавляем, пока не обновится базовый образ python:3.12-slim с патчем.
+CVE-2026-107494
+
+# CVE-2026-124709: OpenSSL DoS via memory leak in QUIC
+# Аналогично: уязвимость в системных компонентах базового образа.
+CVE-2026-124709
+
+# CVE-2026-124851: Zstd info disclosure via uninitialized buffer
+# Патч есть (1.5.7+dfsg-1+deb13u1), но пока не попал в slim-образ.
+CVE-2026-124851
